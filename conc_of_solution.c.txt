@@ -1,0 +1,20 @@
+/*concentration of solution using formula c=m/v*/
+#include <stdio.h>
+int main()
+    {
+    int i,n;
+    float m,v,c;
+    printf("enter number of samples:");
+    scanf("%d",&n);
+    for(i=1;i<=n;i++)
+    {
+        printf("\nsample %d\n",i);
+        printf("enter mass of solute(m):");
+        scanf("%f",&m);
+        printf("enter volume of solution(v):");
+        scanf("%f",&v);
+        c=m/v;
+        printf("concentration of sample %d=%.2f\n",i,c);
+    }
+    return 0;
+}
